@@ -1,0 +1,59 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    "teachers": {
+      "$tuid": {
+        ".read": "auth != null && auth.uid === $tuid && auth.token.firebase.sign_in_provider !== 'anonymous'",
+        ".write": "auth != null && auth.uid === $tuid && auth.token.firebase.sign_in_provider !== 'anonymous'"
+      }
+    },
+
+    "sessions": {
+      "$sid": {
+        ".write": "auth != null && auth.token.firebase.sign_in_provider !== 'anonymous' && ((!data.exists() && newData.child('meta/owner').val() === auth.uid) || data.child('meta/owner').val() === auth.uid)",
+        ".read": "auth != null && data.child('meta/owner').val() === auth.uid",
+
+        "meta":   { ".read": "auth != null" },
+        "state":  { ".read": "auth != null" },
+        "item":   { ".read": "auth != null" },
+        "reveal": { ".read": "auth != null" },
+        "hint":   { ".read": "auth != null" },
+        "board":  { ".read": "auth != null" },
+
+        "players": {
+          "$uid": {
+            ".read": "auth != null && auth.uid === $uid",
+            ".write": "auth != null && auth.uid === $uid && root.child('sessions/' + $sid + '/meta/open').val() === true",
+            ".validate": "newData.hasChild('name') && newData.child('name').isString() && newData.child('name').val().length >= 1 && newData.child('name').val().length <= 24",
+            "name":     { ".validate": true },
+            "online":   { ".validate": "newData.isBoolean()" },
+            "joinedAt": { ".validate": "newData.isNumber()" },
+            "lastSeen": { ".validate": "newData.isNumber()" },
+            "team":     { ".validate": "(auth.uid !== $uid) || (data.exists() && newData.val() === data.val()) || !newData.exists()" },
+            "$other":   { ".validate": false }
+          }
+        },
+
+        "answers": {
+          "$key": {
+            "$uid": {
+              ".read": "auth != null && auth.uid === $uid",
+              ".write": "auth != null && auth.uid === $uid && !data.exists() && newData.exists() && root.child('sessions/' + $sid + '/state/phase').val() === 'playing' && root.child('sessions/' + $sid + '/state/paused').val() !== true && root.child('sessions/' + $sid + '/state/accepting').val() === true && root.child('sessions/' + $sid + '/state/itemKey').val() === $key",
+              ".validate": "newData.hasChildren(['v', 't']) && newData.child('t').val() <= now"
+            }
+          }
+        },
+
+        "results": {
+          "$key": { "$uid": { ".read": "auth != null && auth.uid === $uid" } }
+        },
+
+        "scores": {
+          "$uid": { ".read": "auth != null && auth.uid === $uid" }
+        }
+      }
+    }
+  }
+}

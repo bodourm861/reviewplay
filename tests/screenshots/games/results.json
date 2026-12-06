@@ -1,0 +1,277 @@
+[
+ {
+  "name": "Word (.docx) upload → question bank",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "All game types added to ONE session from ONE upload",
+  "ok": true,
+  "detail": "21 activities"
+ },
+ {
+  "name": "Team mode: students auto-assigned to different teams",
+  "ok": true,
+  "detail": "Team Princesses2 / Team Dragons2"
+ },
+ {
+  "name": "Arabic interface with right-to-left layout",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🗺️ Treasure Hunt] (choice) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🗺️ Treasure Hunt] correct answer revealed → student scored",
+  "ok": true,
+  "detail": "🎉 Correct!  +15 pointsCorrect answer: Because his"
+ },
+ {
+  "name": "[🏰 Escape the Castle] (text) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🏰 Escape the Castle] correct answer revealed → student scored",
+  "ok": true,
+  "detail": "🎉 Correct!  +15 pointsCorrect answer: tent"
+ },
+ {
+  "name": "[Spin the Wheel] wheel spins on all screens and lands on the same question",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🎡 Spin the Wheel] (choice) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🎡 Spin the Wheel] correct answer revealed → student scored",
+  "ok": true,
+  "detail": "🎉 Correct!  +15 pointsCorrect answer: oasis"
+ },
+ {
+  "name": "[💎 Millionaire Challenge] 50:50 lifeline removes options for everyone",
+  "ok": true,
+  "detail": "1 of 3 removed"
+ },
+ {
+  "name": "[💎 Millionaire Challenge] Ask the Class shows the class poll",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[💎 Millionaire Challenge] (choice) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[💎 Millionaire Challenge] correct answer revealed → student scored",
+  "ok": true,
+  "detail": "🎉 Correct!  +15 pointsCorrect answer: Because his"
+ },
+ {
+  "name": "[🔍 Word Detective] (text) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🔍 Word Detective] correct answer revealed → student scored",
+  "ok": true,
+  "detail": "🎉 Correct!  +15 pointsCorrect answer: sandstorm"
+ },
+ {
+  "name": "[🔗 Match It] (match) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🔗 Match It] answer revealed to students",
+  "ok": true,
+  "detail": "👍 Good try!  +8 pointsCorrect answer: thirsty = N"
+ },
+ {
+  "name": "[🧱 Sentence Builder] (order) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🧱 Sentence Builder] answer revealed to students",
+  "ok": true,
+  "detail": "💪 Not quite!Correct answer: There are many camels"
+ },
+ {
+  "name": "[🐞 Find the Mistake] (tapword) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🐞 Find the Mistake] correct answer revealed → student scored",
+  "ok": true,
+  "detail": "🎉 Correct!  +15 pointsCorrect answer: \"are\" shoul"
+ },
+ {
+  "name": "[🧩 The Missing Word] (choice) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🧩 The Missing Word] correct answer revealed → student scored",
+  "ok": true,
+  "detail": "🎉 Correct!  +15 pointsCorrect answer: tent"
+ },
+ {
+  "name": "[⚡ True or False Arena] (choice) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[⚡ True or False Arena] correct answer revealed → student scored",
+  "ok": true,
+  "detail": "🎉 Correct!  +15 pointsCorrect answer: False"
+ },
+ {
+  "name": "[🃏 Memory Match] (memory) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🃏 Memory Match] answer revealed to students",
+  "ok": true,
+  "detail": "👍 Good try!  +2 pointsCorrect answer: sandstorm ="
+ },
+ {
+  "name": "[🔤 Unscramble Challenge] (order) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🔤 Unscramble Challenge] answer revealed to students",
+  "ok": true,
+  "detail": "💪 Not quite!Correct answer: camel"
+ },
+ {
+  "name": "[🏎️ Grammar Race] (choice) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🏎️ Grammar Race] correct answer revealed → student scored",
+  "ok": true,
+  "detail": "🎉 Correct!  +15 pointsCorrect answer: False"
+ },
+ {
+  "name": "[🏆 Who Wants to Be a Grammar Champion?] (tapword) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🏆 Who Wants to Be a Grammar Champion?] correct answer revealed → student scored",
+  "ok": true,
+  "detail": "🎉 Correct!  +15 pointsCorrect answer: \"are\" shoul"
+ },
+ {
+  "name": "[Mystery Box] teacher opens a chosen box",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🎁 Mystery Box] (text) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🎁 Mystery Box] correct answer revealed → student scored",
+  "ok": true,
+  "detail": "🎉 Correct!  +20 pointsCorrect answer: There is a "
+ },
+ {
+  "name": "[Jeopardy] teacher picks a category/points tile; students get that question",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[📺 Jeopardy Challenge] (choice) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[📺 Jeopardy Challenge] correct answer revealed → student scored",
+  "ok": true,
+  "detail": "🎉 Correct!  +10 pointsCorrect answer: False"
+ },
+ {
+  "name": "[✏️ Crossword Challenge] (crossword) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[✏️ Crossword Challenge] answer revealed to students",
+  "ok": true,
+  "detail": "💪 Not quite!Correct answer: 3 across: SANDSTORM ·"
+ },
+ {
+  "name": "[🔎 Word Search] (wordsearch) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🔎 Word Search] answer revealed to students",
+  "ok": true,
+  "detail": "💪 Not quite!Correct answer: DESERT, CAMEL, OASIS,"
+ },
+ {
+  "name": "[✍️ Correct the Sentence] (text) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[✍️ Correct the Sentence] correct answer revealed → student scored",
+  "ok": true,
+  "detail": "🎉 Correct!  +20 pointsCorrect answer: I ate an ap"
+ },
+ {
+  "name": "[🐉 Final Boss Battle] (text) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🐉 Final Boss Battle] correct answer revealed → student scored",
+  "ok": true,
+  "detail": "🎉 Correct!  +20 pointsCorrect answer: There is a "
+ },
+ {
+  "name": "[📝 Writing Corner] (open) both answers received by teacher",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[Writing] teacher marks a written answer",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[📝 Writing Corner] answer revealed to students",
+  "ok": true,
+  "detail": "📝 Your teacher will mark this."
+ },
+ {
+  "name": "Team leaderboard shown to students",
+  "ok": true,
+  "detail": "🏁 Team👑 Team Princesses250🐉 Team Dragons80⭐ 250 points🌟 15 stars🎖️ Level 5"
+ },
+ {
+  "name": "One combined report for all games",
+  "ok": true,
+  "detail": "6 sections"
+ },
+ {
+  "name": "No JavaScript errors",
+  "ok": true,
+  "detail": ""
+ }
+]

@@ -1,0 +1,12 @@
+{
+  "database": {
+    "rules": "database.rules.json"
+  },
+  "hosting": {
+    "public": ".",
+    "ignore": ["firebase.json", "database.rules.json", "**/.*", "tools/**", "tests/**", "node_modules/**", "*.md"],
+    "headers": [
+      { "source": "**/*.@(js|mjs|css)", "headers": [{ "key": "Cache-Control", "value": "max-age=300" }] }
+    ]
+  }
+}

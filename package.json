@@ -1,0 +1,17 @@
+{
+  "name": "reviewplay",
+  "version": "1.0.0",
+  "description": "ReviewPlay – free interactive, teacher-paced revision classroom",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node tools/relay-server.mjs 8080",
+    "test": "node tests/generator.test.mjs && node tests/e2e.mjs",
+    "test:games": "node tests/e2e-games.mjs",
+    "deploy": "firebase deploy"
+  },
+  "devDependencies": {
+    "playwright": "^1.48.0"
+  },
+  "license": "MIT"
+}

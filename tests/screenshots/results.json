@@ -1,0 +1,502 @@
+[
+ {
+  "name": "PDF extracted: objectives, vocabulary, rules, passage, questions found",
+  "ok": true,
+  "detail": "counts 7/8/4/9/1/12/8/1"
+ },
+ {
+  "name": "Question bank generated automatically",
+  "ok": true,
+  "detail": "172 questions"
+ },
+ {
+  "name": "Unanswerable question flagged for teacher review (not guessed)",
+  "ok": true,
+  "detail": "1 flagged"
+ },
+ {
+  "name": "Teacher can edit a generated question",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "Teacher can add her own question",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "Game collection generated from ONE upload",
+  "ok": true,
+  "detail": "20 different games available"
+ },
+ {
+  "name": "Session plan has several games",
+  "ok": true,
+  "detail": "⚡ 🧩 🔗 🐞 🧱 🎁 ✍️ 🐉"
+ },
+ {
+  "name": "Revision saved in My Revision Library",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "Unique student joining link created",
+  "ok": true,
+  "detail": "http://localhost:8080/join.html?s=wbfau4qx1"
+ },
+ {
+  "name": "Teacher sees students joining in real time",
+  "ok": true,
+  "detail": "Sara, Omar, Lina"
+ },
+ {
+  "name": "Waiting room shows number of students joined",
+  "ok": true,
+  "detail": "3"
+ },
+ {
+  "name": "A student cannot start/advance the session (write rejected)",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "Students still waiting (cannot start themselves)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "START: first activity appears on all student screens",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[⚡ True or False Arena] all students see exactly the same question",
+  "ok": true,
+  "detail": "One day, a sandstorm started."
+ },
+ {
+  "name": "[⚡ True or False Arena] correct answer hidden from students before REVEAL",
+  "ok": true,
+  "detail": "{\"teachers\":false,\"reveal\":false,\"others\":false,\"rightShown\":false}"
+ },
+ {
+  "name": "[⚡ True or False Arena] students cannot see each other's answers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[⚡ True or False Arena] teacher sees individual answers live (choice)",
+  "ok": true,
+  "detail": "Lina💭 still thinking… | OmarFalse✖ | SaraTrue✔"
+ },
+ {
+  "name": "[⚡ True or False Arena] LOCK ANSWERS: late submission rejected by server",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[⚡ True or False Arena] duplicate answer submission prevented",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[⚡ True or False Arena] REVEAL: right/wrong feedback for each student",
+  "ok": true,
+  "detail": "🎉 Correct!  +10 pointsCorrect answer: T | 💪 Not quite!Correct answer: True"
+ },
+ {
+  "name": "[⚡ True or False Arena] NEXT QUESTION: all students move together",
+  "ok": true,
+  "detail": "Question 2 of 4"
+ },
+ {
+  "name": "NEXT ACTIVITY → \"🧩 The Missing Word\" on all screens, same link, names kept",
+  "ok": true,
+  "detail": "The Missing Word"
+ },
+ {
+  "name": "[🧩 The Missing Word] all students see exactly the same question",
+  "ok": true,
+  "detail": "The sun ______ every day in the desert."
+ },
+ {
+  "name": "[🧩 The Missing Word] correct answer hidden from students before REVEAL",
+  "ok": true,
+  "detail": "{\"teachers\":false,\"reveal\":false,\"others\":false,\"rightShown\":false}"
+ },
+ {
+  "name": "[🧩 The Missing Word] students cannot see each other's answers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🧩 The Missing Word] teacher sees individual answers live (choice)",
+  "ok": true,
+  "detail": "Lina💭 still thinking… | Omarshine✖ | Sarashines✔"
+ },
+ {
+  "name": "[🧩 The Missing Word] LOCK ANSWERS: late submission rejected by server",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[🧩 The Missing Word] duplicate answer submission prevented",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[🧩 The Missing Word] REVEAL: right/wrong feedback for each student",
+  "ok": true,
+  "detail": "🎉 Correct!  +10 pointsCorrect answer: s | 💪 Not quite!Correct answer: shines"
+ },
+ {
+  "name": "[🧩 The Missing Word] NEXT QUESTION: all students move together",
+  "ok": true,
+  "detail": "Question 2 of 4"
+ },
+ {
+  "name": "PAUSE: students see the pause screen and cannot interact",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "RESUME: students can continue",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "HIDE QUESTION: question disappears from student screens",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "SHOW QUESTION: question reappears",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "REVEAL HINT appears on student screens",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "RESET QUESTION: answers cleared, students can answer again",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "NEXT ACTIVITY → \"🔗 Match It\" on all screens, same link, names kept",
+  "ok": true,
+  "detail": "Match It"
+ },
+ {
+  "name": "[🔗 Match It] all students see exactly the same question",
+  "ok": true,
+  "detail": "Match each word with its meaning."
+ },
+ {
+  "name": "[🔗 Match It] correct answer hidden from students before REVEAL",
+  "ok": true,
+  "detail": "{\"teachers\":false,\"reveal\":false,\"others\":false,\"rightShown\":false}"
+ },
+ {
+  "name": "[🔗 Match It] students cannot see each other's answers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🔗 Match It] teacher sees individual answers live (match)",
+  "ok": true,
+  "detail": "Lina💭 still thinking… | Omarthirsty→A very dry place with lots of sand and little rain, camel→A large animal with a hump that can walk for days without water, "
+ },
+ {
+  "name": "[🔗 Match It] LOCK ANSWERS: late submission rejected by server",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[🔗 Match It] duplicate answer submission prevented",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[🔗 Match It] REVEAL: answer appears on student screens",
+  "ok": true,
+  "detail": "👍 Good try!  +8 pointsCorrect answer: thirsty = N | 👍 Good try!  +8 pointsCorrect answer: thirsty = N"
+ },
+ {
+  "name": "[🔗 Match It] NEXT QUESTION: all students move together",
+  "ok": true,
+  "detail": "Question 2 of 2"
+ },
+ {
+  "name": "PREVIOUS QUESTION synchronises all students",
+  "ok": true,
+  "detail": "Question 1 of 2"
+ },
+ {
+  "name": "NEXT ACTIVITY → \"🐞 Find the Mistake\" on all screens, same link, names kept",
+  "ok": true,
+  "detail": "Find the Mistake"
+ },
+ {
+  "name": "[🐞 Find the Mistake] all students see exactly the same question",
+  "ok": true,
+  "detail": "Tap the word that is wrong."
+ },
+ {
+  "name": "[🐞 Find the Mistake] correct answer hidden from students before REVEAL",
+  "ok": true,
+  "detail": "{\"teachers\":false,\"reveal\":false,\"others\":false,\"rightShown\":false}"
+ },
+ {
+  "name": "[🐞 Find the Mistake] students cannot see each other's answers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🐞 Find the Mistake] teacher sees individual answers live (tapword)",
+  "ok": true,
+  "detail": "Lina💭 still thinking… | OmarShe✖ | Saradrink✔"
+ },
+ {
+  "name": "[🐞 Find the Mistake] LOCK ANSWERS: late submission rejected by server",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[🐞 Find the Mistake] duplicate answer submission prevented",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[🐞 Find the Mistake] REVEAL: right/wrong feedback for each student",
+  "ok": true,
+  "detail": "🎉 Correct!  +15 pointsCorrect answer: \" | 💪 Not quite!Correct answer: \"drink\" sho"
+ },
+ {
+  "name": "[🐞 Find the Mistake] NEXT QUESTION: all students move together",
+  "ok": true,
+  "detail": "Question 2 of 4"
+ },
+ {
+  "name": "NEXT ACTIVITY → \"🧱 Sentence Builder\" on all screens, same link, names kept",
+  "ok": true,
+  "detail": "Sentence Builder"
+ },
+ {
+  "name": "[🧱 Sentence Builder] all students see exactly the same question",
+  "ok": true,
+  "detail": "Put the words in the correct order."
+ },
+ {
+  "name": "[🧱 Sentence Builder] correct answer hidden from students before REVEAL",
+  "ok": true,
+  "detail": "{\"teachers\":false,\"reveal\":false,\"others\":false,\"rightShown\":false}"
+ },
+ {
+  "name": "[🧱 Sentence Builder] students cannot see each other's answers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🧱 Sentence Builder] teacher sees individual answers live (order)",
+  "ok": true,
+  "detail": "Lina💭 still thinking… | Omardrinks She every morning. water✖ | Saradrinks She every morning. water✖"
+ },
+ {
+  "name": "[🧱 Sentence Builder] LOCK ANSWERS: late submission rejected by server",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[🧱 Sentence Builder] duplicate answer submission prevented",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[🧱 Sentence Builder] REVEAL: answer appears on student screens",
+  "ok": true,
+  "detail": "💪 Not quite!Correct answer: She drinks water ever | 💪 Not quite!Correct answer: She drinks water ever"
+ },
+ {
+  "name": "[🧱 Sentence Builder] NEXT QUESTION: all students move together",
+  "ok": true,
+  "detail": "Question 2 of 4"
+ },
+ {
+  "name": "NEXT ACTIVITY → \"🎁 Mystery Box\" on all screens, same link, names kept",
+  "ok": true,
+  "detail": "Mystery Box"
+ },
+ {
+  "name": "[🎁 Mystery Box] all students see exactly the same question",
+  "ok": true,
+  "detail": "Correct this sentence:"
+ },
+ {
+  "name": "[🎁 Mystery Box] correct answer hidden from students before REVEAL",
+  "ok": true,
+  "detail": "{\"teachers\":false,\"reveal\":false,\"others\":false,\"rightShown\":false}"
+ },
+ {
+  "name": "[🎁 Mystery Box] students cannot see each other's answers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🎁 Mystery Box] teacher sees individual answers live (text)",
+  "ok": true,
+  "detail": "Lina💭 still thinking… | Omarmy answer✖ | Saramy answer✖"
+ },
+ {
+  "name": "[🎁 Mystery Box] LOCK ANSWERS: late submission rejected by server",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[🎁 Mystery Box] duplicate answer submission prevented",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[🎁 Mystery Box] REVEAL: answer appears on student screens",
+  "ok": true,
+  "detail": "💪 Not quite!Correct answer: There is a palm tree  | 💪 Not quite!Correct answer: There is a palm tree "
+ },
+ {
+  "name": "[🎁 Mystery Box] NEXT QUESTION: all students move together",
+  "ok": true,
+  "detail": "Question 2 of 4"
+ },
+ {
+  "name": "NEXT ACTIVITY → \"✍️ Correct the Sentence\" on all screens, same link, names kept",
+  "ok": true,
+  "detail": "Correct the Sentence"
+ },
+ {
+  "name": "[✍️ Correct the Sentence] all students see exactly the same question",
+  "ok": true,
+  "detail": "Correct this sentence:"
+ },
+ {
+  "name": "[✍️ Correct the Sentence] correct answer hidden from students before REVEAL",
+  "ok": true,
+  "detail": "{\"teachers\":false,\"reveal\":false,\"others\":false,\"rightShown\":false}"
+ },
+ {
+  "name": "[✍️ Correct the Sentence] students cannot see each other's answers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[✍️ Correct the Sentence] teacher sees individual answers live (text)",
+  "ok": true,
+  "detail": "Lina💭 still thinking… | Omarmy answer✖ | Saramy answer✖"
+ },
+ {
+  "name": "[✍️ Correct the Sentence] LOCK ANSWERS: late submission rejected by server",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[✍️ Correct the Sentence] duplicate answer submission prevented",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[✍️ Correct the Sentence] REVEAL: answer appears on student screens",
+  "ok": true,
+  "detail": "💪 Not quite!Correct answer: I can see an oasis. | 💪 Not quite!Correct answer: I can see an oasis."
+ },
+ {
+  "name": "[✍️ Correct the Sentence] NEXT QUESTION: all students move together",
+  "ok": true,
+  "detail": "Question 2 of 4"
+ },
+ {
+  "name": "NEXT ACTIVITY → \"🐉 Final Boss Battle\" on all screens, same link, names kept",
+  "ok": true,
+  "detail": "Final Boss Battle"
+ },
+ {
+  "name": "[🐉 Final Boss Battle] all students see exactly the same question",
+  "ok": true,
+  "detail": "There ______ a palm tree next to the oasis."
+ },
+ {
+  "name": "[🐉 Final Boss Battle] correct answer hidden from students before REVEAL",
+  "ok": true,
+  "detail": "{\"teachers\":false,\"reveal\":false,\"others\":false,\"rightShown\":false}"
+ },
+ {
+  "name": "[🐉 Final Boss Battle] students cannot see each other's answers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "[🐉 Final Boss Battle] teacher sees individual answers live (choice)",
+  "ok": true,
+  "detail": "Lina💭 still thinking… | Omaram✖ | Sarais✔"
+ },
+ {
+  "name": "[🐉 Final Boss Battle] LOCK ANSWERS: late submission rejected by server",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[🐉 Final Boss Battle] duplicate answer submission prevented",
+  "ok": true,
+  "detail": "HTTP 403"
+ },
+ {
+  "name": "[🐉 Final Boss Battle] REVEAL: right/wrong feedback for each student",
+  "ok": true,
+  "detail": "🎉 Correct!  +10 pointsCorrect answer: i | 💪 Not quite!Correct answer: is"
+ },
+ {
+  "name": "[🐉 Final Boss Battle] NEXT QUESTION: all students move together",
+  "ok": true,
+  "detail": "Question 2 of 4"
+ },
+ {
+  "name": "Scores identical on teacher monitor and student screens",
+  "ok": true,
+  "detail": "[[\"Sara\",\"53 pts\"],[\"Omar\",\"8 pts\"],[\"Lina\",\"0 pts\"]] vs ⭐ 53,⭐ 8,⭐ 0"
+ },
+ {
+  "name": "Student refresh/reconnect keeps name & score (no duplicate)",
+  "ok": true,
+  "detail": "🎮ReviewPlay👤 Omar⭐ 8🔊العربية"
+ },
+ {
+  "name": "Teacher refresh: Control Room, students and scores recovered",
+  "ok": true,
+  "detail": "3 students"
+ },
+ {
+  "name": "END SESSION: every student gets the completion screen",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "Combined report covering ALL games generated",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "Report downloads as Excel (.xlsx)",
+  "ok": true,
+  "detail": "21267 bytes"
+ },
+ {
+  "name": "Report saved in the library (Previous results)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "No JavaScript errors in any browser",
+  "ok": true,
+  "detail": ""
+ }
+]
